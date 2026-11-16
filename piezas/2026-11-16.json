@@ -1,0 +1,79 @@
+[
+  {
+    "id": "23",
+    "tipo": "tarjeta",
+    "section": "Agente",
+    "label": "Organización",
+    "meta": "Producción · 2026",
+    "quote": "Un agente pequeño que usamos <q>cada mañana.</q>",
+    "sub": "Caso real: nuestro <b>agente de organización</b> en Telegram, con n8n y Claude."
+  },
+  {
+    "id": "24",
+    "tipo": "tarjeta",
+    "section": "§ II",
+    "label": "Criterio",
+    "meta": "MMXXVI — 24",
+    "quote": "¿Qué tienes en producción hoy <q>y quién lo usa?</q>"
+  },
+  {
+    "id": "25",
+    "tipo": "tarjeta",
+    "section": "Athria",
+    "label": "Oracle APEX · agentes",
+    "meta": "Producción · 2026",
+    "quote": "Construido con agentes <q>sobre Oracle APEX.</q>",
+    "sub": "Caso real en <b>Athria</b>, nuestro software de gestión de clubes de atletismo."
+  },
+  {
+    "id": "26",
+    "tipo": "carrusel",
+    "section": "§ III",
+    "label": "Método",
+    "pages": [
+      {
+        "kind": "cover",
+        "text": "Antes de producción: <q>cómo se va a equivocar.</q>",
+        "sub": "Cuatro decisiones que tomamos antes de construir un agente."
+      },
+      {
+        "kind": "point",
+        "n": "01",
+        "title": "Dónde se valida",
+        "body": "Cada fase comprueba su salida contra reglas del negocio. <b>En nuestro pipeline de competiciones, cada fase tiene su control.</b>"
+      },
+      {
+        "kind": "point",
+        "n": "02",
+        "title": "Qué se detiene",
+        "body": "Si una validación falla, el agente para y avisa. <b>No adivina ni sigue.</b>"
+      },
+      {
+        "kind": "point",
+        "n": "03",
+        "title": "Quién lo ve",
+        "body": "Un responsable con nombre recibe el aviso <b>y sabe qué hacer con él.</b>"
+      },
+      {
+        "kind": "point",
+        "n": "04",
+        "title": "Cómo se corrige",
+        "body": "Cada error se convierte en un caso de prueba. <b>En Athria, cada cambio valida los flujos críticos antes de salir.</b>"
+      },
+      {
+        "kind": "end",
+        "text": "Un fallo a tiempo es un aviso. <q>Tarde, es un dato erróneo.</q>",
+        "sub": "hola@branthia.com"
+      }
+    ]
+  },
+  {
+    "id": "27",
+    "tipo": "tarjeta",
+    "section": "§ V",
+    "label": "Trayectoria",
+    "meta": "MMXXVI — 27",
+    "quote": "Más de 20 sectores. <q>Ninguno funcionó igual.</q>",
+    "sub": "Foxconn · Toyota Seguros · Fira de Lleida"
+  }
+]
