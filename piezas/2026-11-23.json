@@ -1,0 +1,85 @@
+[
+  {
+    "id": "28",
+    "tipo": "tarjeta",
+    "section": "§ I",
+    "label": "Jump Meter · visión por ordenador",
+    "meta": "Construido · 2026",
+    "quote": "Un salto medido con la cámara <q>de un móvil. Sin chat.</q>",
+    "sub": "Caso real: <b>Jump Meter</b>, visión por ordenador para longitud y triple."
+  },
+  {
+    "id": "29",
+    "tipo": "tarjeta",
+    "section": "§ IV",
+    "label": "IA por área",
+    "meta": "MMXXVI — 29",
+    "quote": "Donde alguien teclea un documento, <q>hay un agente con retorno.</q>",
+    "sub": "Compras · administración · legal · operaciones"
+  },
+  {
+    "id": "30",
+    "tipo": "tarjeta",
+    "section": "Cohexia",
+    "label": "PRM · beta",
+    "meta": "Construido · 2026",
+    "quote": "El partner en riesgo, <q>antes de que lo vea su gestor.</q>",
+    "sub": "Caso real en <b>Cohexia</b>, nuestro PRM para empresas que venden por canal."
+  },
+  {
+    "id": "31",
+    "tipo": "tarjeta",
+    "section": "§ II",
+    "label": "Criterio",
+    "meta": "MMXXVI — 31",
+    "quote": "Una persona senior con agentes <q>frente a un equipo de diez.</q>"
+  },
+  {
+    "id": "32",
+    "tipo": "carrusel",
+    "section": "§ III",
+    "label": "Método",
+    "pages": [
+      {
+        "kind": "cover",
+        "text": "Antes del agente, <q>una cuenta.</q>",
+        "sub": "Cinco datos que pedimos antes de construir."
+      },
+      {
+        "kind": "point",
+        "n": "01",
+        "title": "Horas",
+        "body": "Cuánto tiempo consume hoy el proceso. <b>Medido, no estimado.</b>"
+      },
+      {
+        "kind": "point",
+        "n": "02",
+        "title": "Errores",
+        "body": "Cuánto cuesta cada error <b>y quién lo descubre hoy.</b>"
+      },
+      {
+        "kind": "point",
+        "n": "03",
+        "title": "Coste por tarea",
+        "body": "Por documento, correo o registro procesado. <b>Medible desde el primer día.</b>"
+      },
+      {
+        "kind": "point",
+        "n": "04",
+        "title": "Intervención",
+        "body": "Cuántas veces tendrá que entrar una persona <b>a revisar o corregir.</b>"
+      },
+      {
+        "kind": "point",
+        "n": "05",
+        "title": "Responsable",
+        "body": "Quién firma <b>que el número se ha movido.</b>"
+      },
+      {
+        "kind": "end",
+        "text": "Si la cuenta no sale, <q>no se construye.</q>",
+        "sub": "hola@branthia.com"
+      }
+    ]
+  }
+]
