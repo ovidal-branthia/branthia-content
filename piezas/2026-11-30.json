@@ -1,0 +1,42 @@
+[
+  {
+    "id": "33",
+    "tipo": "tarjeta",
+    "section": "Taxhia",
+    "label": "Facturación · 303",
+    "meta": "Construido · 2026",
+    "quote": "Decidir qué no se construye <q>también es diseñar.</q>",
+    "sub": "Caso real en <b>Taxhia</b>, nuestro software de facturación con 303 y Verifactu."
+  },
+  {
+    "id": "34",
+    "tipo": "carrusel",
+    "section": "§ III",
+    "label": "Método",
+    "pages": [
+      {"kind": "cover", "text": "Sin evals, cada cambio <q>es una apuesta.</q>", "sub": "Cuatro piezas antes de tocar un agente en producción."},
+      {"kind": "point", "n": "01", "title": "Casos reales", "body": "Sacados del proceso, no inventados. <b>Incluidos los raros.</b>"},
+      {"kind": "point", "n": "02", "title": "Resultado esperado", "body": "Qué tiene que salir en cada caso. <b>Escrito antes de construir.</b>"},
+      {"kind": "point", "n": "03", "title": "En cada cambio", "body": "Prompt, modelo o regla de negocio: <b>se ejecutan todas, siempre.</b>"},
+      {"kind": "point", "n": "04", "title": "Umbral", "body": "Qué parte tiene que pasar para desplegar. <b>Lo fija el responsable del proceso.</b>"},
+      {"kind": "end", "text": "Un agente que se puede cambiar <q>sin miedo.</q>", "sub": "hola@branthia.com"}
+    ]
+  },
+  {
+    "id": "35",
+    "tipo": "tarjeta",
+    "section": "§ I",
+    "label": "Sistema de contenido",
+    "meta": "Construido · 2026",
+    "quote": "Cada descarte <q>deja una lección escrita.</q>",
+    "sub": "Caso real: el <b>sistema de contenido</b> que prepara esta página."
+  },
+  {
+    "id": "36",
+    "tipo": "tarjeta",
+    "section": "§ II",
+    "label": "Criterio",
+    "meta": "MMXXVI — 36",
+    "quote": "Una demo siempre funciona. <q>Para eso está hecha.</q>"
+  }
+]
