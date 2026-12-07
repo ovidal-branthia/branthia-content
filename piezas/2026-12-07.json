@@ -1,0 +1,51 @@
+[
+  {
+    "id": "37",
+    "tipo": "tarjeta",
+    "section": "Athria",
+    "label": "Gestión de clubes · producción",
+    "meta": "Construido · 2026",
+    "quote": "Los agentes leen la especificación <q>antes de tocar el código.</q>",
+    "sub": "Caso real en <b>Athria</b>, nuestro software de gestión de clubes de atletismo."
+  },
+  {
+    "id": "38",
+    "tipo": "tarjeta",
+    "section": "§ II",
+    "label": "Criterio",
+    "meta": "MMXXVI — 38",
+    "quote": "Un chat en la intranet <q>no es implantar IA.</q>"
+  },
+  {
+    "id": "39",
+    "tipo": "carrusel",
+    "section": "§ III",
+    "label": "Método",
+    "pages": [
+      {"kind": "cover", "text": "Primero, dónde valida <q>una persona.</q>", "sub": "Cuatro decisiones antes de automatizar un proceso."},
+      {"kind": "point", "n": "01", "title": "Lo hace solo", "body": "Error barato y fácil de detectar. <b>Sin revisión previa.</b>"},
+      {"kind": "point", "n": "02", "title": "Propone y alguien valida", "body": "Nada sale sin el visto bueno <b>de una persona.</b>"},
+      {"kind": "point", "n": "03", "title": "No lo toca", "body": "Decisiones con dueño. <b>El agente prepara, no decide.</b>"},
+      {"kind": "point", "n": "04", "title": "Se revisa el reparto", "body": "Con las evals delante: <b>un paso sube o baja de nivel.</b>"},
+      {"kind": "end", "text": "Lo firma el responsable <q>del proceso.</q>", "sub": "hola@branthia.com"}
+    ]
+  },
+  {
+    "id": "40",
+    "tipo": "tarjeta",
+    "section": "Pipeline",
+    "label": "Competiciones · operaciones",
+    "meta": "Construido · 2026",
+    "quote": "Si un dato no cuadra, <q>el pipeline se para y avisa.</q>",
+    "sub": "Caso real: nuestro <b>pipeline de competiciones</b>, de PDF a datos validados."
+  },
+  {
+    "id": "41",
+    "tipo": "tarjeta",
+    "section": "§ V",
+    "label": "Trayectoria",
+    "meta": "MMXXVI — 41",
+    "quote": "Un agente aprende el proceso descrito, <q>no el que se sigue.</q>",
+    "sub": "Marketing automation y CRM · banca · seguros · automoción"
+  }
+]
