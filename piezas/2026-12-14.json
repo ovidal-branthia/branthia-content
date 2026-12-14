@@ -1,0 +1,42 @@
+[
+  {
+    "id": "42",
+    "tipo": "tarjeta",
+    "section": "Taxhia",
+    "label": "Administración · 303",
+    "meta": "IA por área · 2026",
+    "quote": "El IVA del trimestre <q>no necesita a nadie tecleando.</q>",
+    "sub": "Caso real en <b>Taxhia</b>, nuestro software de facturación con 303 y Verifactu."
+  },
+  {
+    "id": "43",
+    "tipo": "tarjeta",
+    "section": "Athria",
+    "label": "Gestión de clubes · producción",
+    "meta": "Construido · 2026",
+    "quote": "Producción es cobrar cuotas cada mes, <q>no enseñar una demo.</q>",
+    "sub": "Caso real en <b>Athria</b>, nuestro software de gestión de clubes de atletismo."
+  },
+  {
+    "id": "44",
+    "tipo": "tarjeta",
+    "section": "§ II",
+    "label": "Criterio",
+    "meta": "MMXXVI — 44",
+    "quote": "Un presupuesto de IA sin responsable <q>es una suscripción.</q>"
+  },
+  {
+    "id": "45",
+    "tipo": "carrusel",
+    "section": "§ I",
+    "label": "Construido",
+    "pages": [
+      {"kind": "cover", "text": "Ocho sistemas con IA. <q>Todos en uso.</q>", "sub": "Lo que hemos construido en 2026."},
+      {"kind": "point", "n": "01", "title": "Producto", "body": "<b>Athria</b> en producción. <b>Cohexia</b> en beta privada. <b>Taxhia</b> genera nuestro 303."},
+      {"kind": "point", "n": "02", "title": "Operaciones", "body": "PDFs de resultados convertidos en datos validados. <b>Normativas leídas, pruebas generadas.</b>"},
+      {"kind": "point", "n": "03", "title": "Fuera de la pantalla", "body": "<b>Jump Meter</b>: un salto medido con la cámara de un móvil."},
+      {"kind": "point", "n": "04", "title": "Uso diario", "body": "Un agente que prepara nuestra mañana. <b>Un sistema que prepara esta página.</b>"},
+      {"kind": "end", "text": "Un método. <q>Ocho sistemas.</q>", "sub": "hola@branthia.com"}
+    ]
+  }
+]
