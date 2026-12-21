@@ -1,0 +1,38 @@
+[
+  {
+    "id": "46",
+    "tipo": "tarjeta",
+    "section": "§ III",
+    "label": "Método",
+    "meta": "MMXXVI — 46",
+    "quote": "El error caro: empezar sin código <q>algo que es producto.</q>",
+    "dark": true
+  },
+  {
+    "id": "47",
+    "tipo": "tarjeta",
+    "section": "§ I",
+    "label": "Jump Meter · visión por ordenador",
+    "meta": "Construido · 2026",
+    "quote": "Píxeles convertidos en centímetros, <q>con la cámara de un móvil.</q>",
+    "sub": "Caso real: <b>Jump Meter</b>, medición de saltos con visión por ordenador."
+  },
+  {
+    "id": "48",
+    "tipo": "tarjeta",
+    "section": "§ V",
+    "label": "Trayectoria",
+    "meta": "MMXXVI — 48",
+    "quote": "Mismo CRM en motos y en seguros. <q>Dos sistemas distintos.</q>",
+    "sub": "CRM · automoción · seguros"
+  },
+  {
+    "id": "49",
+    "tipo": "tarjeta",
+    "section": "§ I",
+    "label": "Parser de normativas · operaciones",
+    "meta": "Construido · 2026",
+    "quote": "La normativa entra como documento. <q>Las pruebas salen configuradas.</q>",
+    "sub": "Caso real: nuestro <b>parser de normativas</b> de federación."
+  }
+]
