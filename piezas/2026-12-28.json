@@ -1,0 +1,70 @@
+[
+  {
+    "id": "50",
+    "tipo": "tarjeta",
+    "section": "§ II",
+    "label": "Criterio",
+    "meta": "MMXXVII — 50",
+    "quote": "El agente sale a producción. <q>Ahora necesita un responsable.</q>"
+  },
+  {
+    "id": "51",
+    "tipo": "tarjeta",
+    "section": "Athria",
+    "label": "Marcas de atletismo · producción",
+    "meta": "Construido · 2027",
+    "quote": "Las marcas entran desde PDFs, <q>no desde un teclado.</q>",
+    "sub": "Caso real en <b>Athria</b>, con nuestro pipeline de competiciones."
+  },
+  {
+    "id": "52",
+    "tipo": "carrusel",
+    "section": "§ III",
+    "label": "Método",
+    "pages": [
+      {
+        "kind": "cover",
+        "text": "Lo primero que escribimos de un agente: <q>lo que no puede hacer.</q>",
+        "sub": "Cuatro reglas antes de salir a producción."
+      },
+      {
+        "kind": "point",
+        "n": "01",
+        "title": "Qué no puede tocar",
+        "body": "Datos y acciones fuera de su alcance, <b>aunque técnicamente pudiera llegar.</b>"
+      },
+      {
+        "kind": "point",
+        "n": "02",
+        "title": "Cuánto puede gastar",
+        "body": "Un coste por tarea máximo. <b>Si lo supera, se para.</b>"
+      },
+      {
+        "kind": "point",
+        "n": "03",
+        "title": "Cuándo debe parar",
+        "body": "Si un resultado no pasa la validación, <b>avisa en lugar de seguir.</b>"
+      },
+      {
+        "kind": "point",
+        "n": "04",
+        "title": "Qué deja registrado",
+        "body": "Cada acción con su entrada y su salida. <b>Lo que no se registra no se puede revisar.</b>"
+      },
+      {
+        "kind": "end",
+        "text": "Más listo no. <q>Más fiable.</q>",
+        "sub": "hola@branthia.com"
+      }
+    ]
+  },
+  {
+    "id": "53",
+    "tipo": "tarjeta",
+    "section": "Cohexia",
+    "label": "Gestión de partners · beta",
+    "meta": "Construido · 2027",
+    "quote": "Lo difícil de un PRM no es la pantalla. <q>Es saber quién vende a quién.</q>",
+    "sub": "Caso real en <b>Cohexia</b>, nuestro PRM para empresas que venden por canal."
+  }
+]
